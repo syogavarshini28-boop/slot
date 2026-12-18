@@ -1,4 +1,4 @@
-# Ex04 Time Table
+# Ex04 Slot Time Table
 ## Date: 30-10-2026
 
 ## AIM
